@@ -1,0 +1,28 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/nav_graph"
+app:startDestination="@id/home_fragment" >
+<fragment
+    android:id="@+id/home_fragment"
+    android:name="com.fintechapp.presentation.ui.home.HomeFragment"
+    android:label="Home"
+    tools:layout="@layout/fragment_home" />
+<fragment
+    android:id="@+id/transactions_fragment"
+    android:name="com.fintechapp.presentation.ui.transactions.TransactionsFragment"
+    android:label="History" />
+<fragment
+    android:id="@+id/transfer_fragment"
+    android:name="com.fintechapp.presentation.ui.transfer.TransferFragment"
+    android:label="Send" />
+<fragment
+    android:id="@+id/mpesa_fragment"
+    android:name="com.fintechapp.presentation.ui.mpesa.MpesaFragment"
+    android:label="M-Pesa" />
+<fragment
+    android:id="@+id/profile_fragment"
+    android:name="com.fintechapp.presentation.ui.profile.ProfileFragment"
+    android:label="Profile" />
+</navigation>

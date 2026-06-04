@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "mathiasfrohlich.Kotlin",
+    "vscjava.vscode-java-pack",
+    "naco-siren.gradle-language",
+    "vscjava.vscode-gradle",
+    "Google.android-studio-extension"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.fintechapp-mergeDebugResources-75:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "/Users/georgemwamba/.gradle/caches/8.13/transforms/741ca0d64f234c3f6c5e1e699b1c6dc5/transformed/appcompat-1.6.1/res/values-watch-v20/values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}

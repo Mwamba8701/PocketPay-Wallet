@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/gradle.properties">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/gradle.properties" />
+              <option name="originalContent" value="android.useAndroidX=true&#10;android.enableJetifier=true&#10;kotlin.code.style=official&#10;org.gradle.jvmargs=-Xmx2048m -XX:MaxMetaspaceSize=512m&#10;org.gradle.parallel=true&#10;org.gradle.caching=true&#10;org.gradle.java.home=/Library/Java/JavaVirtualMachines/openjdk-17.jdk/Contents/Home&#10;&#10;" />
+              <option name="updatedContent" value="android.useAndroidX=true&#10;android.enableJetifier=true&#10;kotlin.code.style=official&#10;org.gradle.jvmargs=-Xmx2048m -XX:MaxMetaspaceSize=512m&#10;org.gradle.parallel=true&#10;org.gradle.caching=true&#10;org.gradle.java.home=/Library/Java/JavaVirtualMachines/openjdk-17.jdk/Contents/Home&#10;&#10;# Fix for 16KB alignment issue with native libraries&#10;android.enableOnDemandModulesFusing=false&#10;android.bundle.enableUncompressNativeLibraries=false&#10;# Disable modular packaging for compatibility&#10;android.enableSplitApk=false&#10;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.fintechapp-mergeDebugResources-76:/layout/fragment_home.xml",
+        "source": "com.fintechapp-main-79:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.fintechapp-mergeDebugResources-76:/layout/fragment_placeholder.xml",
+        "source": "com.fintechapp-main-79:/layout/fragment_placeholder.xml"
+    },
+    {
+        "merged": "com.fintechapp-mergeDebugResources-76:/layout/activity_main.xml",
+        "source": "com.fintechapp-main-79:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.fintechapp-mergeDebugResources-76:/layout/item_transaction.xml",
+        "source": "com.fintechapp-main-79:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.fintechapp-mergeDebugResources-76:/layout/item_home_header.xml",
+        "source": "com.fintechapp-main-79:/layout/item_home_header.xml"
+    }
+]
